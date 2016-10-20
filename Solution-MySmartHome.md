@@ -7,5 +7,5 @@ La solution MySmartHome exploite les facultés du Raspberry Pi dans un boitier f
 Pour vous renseigner sur le fonctionnement et l'installation de la solution MySmartHome, consultez les rubriques suivantes :
 * [MySmartHome Server]()
 * [MySmartHome Module 12-6-6]()
-* Fonctionnement
-* Installation
+* [Fonctionnement]()
+* [Installation]()
