@@ -1,6 +1,6 @@
 MySmartHome est une solution domotique développée autour du micro-processeur Raspberry Pi 3. Elle permet la configuration des environnements de la maison par commande murale ou par application Web.
 
-== Configuration minimale ==
+# Configuration minimale
 
 Afin de profiter de l'experience MySmartHome, il est indispensable d'être équipé des éléments suivants :
 * MySmartHome Server
